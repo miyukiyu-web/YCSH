@@ -301,6 +301,10 @@
         <a href="#highlights" class="px-7 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold backdrop-blur-sm transition-all" data-i18n="hero_cta_achievements">
           View Outstanding Honors
         </a>
+        <a href="#school-video" class="px-7 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold backdrop-blur-sm transition-all inline-flex items-center gap-2">
+          <i data-lucide="play-circle" class="w-5 h-5" aria-hidden="true"></i>
+          <span data-i18n="hero_cta_video">Watch the Video</span>
+        </a>
       </div>
     </div>
   </section>
@@ -324,6 +328,30 @@
         <div class="text-2xl sm:text-4xl font-black text-accent-emerald" data-i18n="stat_4_num">27+ Schools</div>
         <p class="text-xs sm:text-sm font-medium text-slate-500 mt-1" data-i18n="stat_4_desc">Global school partnerships & sister school networks</p>
       </div>
+    </div>
+  </section>
+
+  <!-- School Video Section -->
+  <section id="school-video" class="scroll-mt-24 pt-16 pb-8 lg:pt-20 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-7 sm:mb-10">
+      <h2 class="text-3xl sm:text-4xl font-black text-brand-900 tracking-tight" data-i18n="school_video_title">Discover Yung-Ching</h2>
+    </div>
+    <div class="bg-slate-900 rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl border border-slate-200">
+      <iframe
+        class="block w-full"
+        style="aspect-ratio: 16 / 9; border: 0;"
+        src="https://www.youtube-nocookie.com/embed/atS7NgcPsWI"
+        title="Yung-Ching High School video"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen></iframe>
+    </div>
+    <div class="mt-5 text-center">
+      <a href="https://www.youtube.com/watch?v=atS7NgcPsWI" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-semibold text-brand-600 hover:text-brand-800 hover:underline">
+        <i data-lucide="external-link" class="w-4 h-4" aria-hidden="true"></i>
+        <span data-i18n="school_video_external">Watch on YouTube</span>
+      </a>
     </div>
   </section>
 
@@ -987,6 +1015,9 @@
 
     const i18nData = {
       en: {
+        hero_cta_video: "Watch the Video",
+        school_video_title: "Discover Yung-Ching",
+        school_video_external: "Watch on YouTube",
         school_title: "Chiayi County Yung Ching High School",
         footer_school_name: "Chiayi County Yung-Ching Senior High School",
         nav_subheading: "Chiayi County Yung Ching High School",
@@ -1146,6 +1177,9 @@
         footer_pillars_t: "Six Strategic Pillars"
       },
       zh: {
+        hero_cta_video: "觀看影片",
+        school_video_title: "走進永慶・看見未來",
+        school_video_external: "前往 YouTube 觀看",
         school_title: "嘉義縣立永慶高級中學",
         footer_school_name: "嘉義縣立永慶高級中學",
         nav_subheading: "Chiayi County Yung Ching High School",
@@ -1305,6 +1339,9 @@
         footer_pillars_t: "辦學核心六大面向"
       },
       ja: {
+        hero_cta_video: "動画を見る",
+        school_video_title: "永慶高校を知る",
+        school_video_external: "YouTube で見る",
         school_title: "嘉義県立永慶高級中学",
         footer_school_name: "嘉義県立永慶高級中学",
         nav_subheading: "Chiayi County Yung Ching High School",
@@ -1464,6 +1501,9 @@
         footer_pillars_t: "教育の6大方針"
       },
       ko: {
+        hero_cta_video: "영상 보기",
+        school_video_title: "영경고등학교 알아보기",
+        school_video_external: "YouTube에서 보기",
         school_title: "자이현립 영경고급중학",
         footer_school_name: "자이현립 영경고급중학",
         nav_subheading: "Chiayi County Yung Ching High School",
